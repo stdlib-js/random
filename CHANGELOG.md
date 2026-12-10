@@ -10,6 +10,7 @@
 
 ### Bug Fixes
 
+-   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565)
 -   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569)
 -   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
@@ -28,6 +29,7 @@
 
 <details>
 
+-   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - **fix:** add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565) _(by Philipp Burckhardt, Athan Reines)_
 -   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - **fix:** correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569) _(by Philipp Burckhardt, Athan Reines)_
 -   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - **fix:** correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570) _(by Philipp Burckhardt, Athan Reines)_
 -   [`3c34c09`](https://github.com/stdlib-js/stdlib/commit/3c34c096a27157637359fddd1069a3ab60b01342) - **refactor:** align stream constructor parameter names with documentation [(#12624)](https://github.com/stdlib-js/stdlib/pull/12624) _(by Philipp Burckhardt, Athan Reines)_
