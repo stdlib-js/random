@@ -26,6 +26,7 @@
 
 <details>
 
+-   [`3c34c09`](https://github.com/stdlib-js/stdlib/commit/3c34c096a27157637359fddd1069a3ab60b01342) - **refactor:** align stream constructor parameter names with documentation [(#12624)](https://github.com/stdlib-js/stdlib/pull/12624) _(by Philipp Burckhardt, Athan Reines)_
 -   [`0cdf981`](https://github.com/stdlib-js/stdlib/commit/0cdf981c4586930e052990437fe8ecf8bce3c498) - **chore:** add keywords [(#13095)](https://github.com/stdlib-js/stdlib/pull/13095) _(by Philipp Burckhardt)_
 -   [`232288f`](https://github.com/stdlib-js/stdlib/commit/232288fede756ba6d545960d5bcbd16271b63073) - **refactor:** use `constants/float64/nan` in `random/base/uniform` [(#16791)](https://github.com/stdlib-js/stdlib/pull/16791) _(by Chirag Anand)_
 -   [`7cf5642`](https://github.com/stdlib-js/stdlib/commit/7cf56423a8fe3e959bd334981a00f8428d086127) - **chore:** clean-up [(#16491)](https://github.com/stdlib-js/stdlib/pull/16491) _(by Philipp Burckhardt)_
