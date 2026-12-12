@@ -10,6 +10,7 @@
 
 ### Bug Fixes
 
+-   [`05de953`](https://github.com/stdlib-js/stdlib/commit/05de95303a8e12e7cc5c1c0d07905284e261d51f) - widen `seed`/`state` types in `random/streams/randi` [(#17417)](https://github.com/stdlib-js/stdlib/pull/17417)
 -   [`f320edb`](https://github.com/stdlib-js/stdlib/commit/f320edb7a60bccb991b25027fd8af70e9d25909a) - widen `seed`/`state` types [(#12568)](https://github.com/stdlib-js/stdlib/pull/12568)
 -   [`371dced`](https://github.com/stdlib-js/stdlib/commit/371dcede7b6ce04a7306829d7329f655fb27be27) - widen instance `seed`/`state` types [(#12567)](https://github.com/stdlib-js/stdlib/pull/12567)
 -   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565)
@@ -31,6 +32,7 @@
 
 <details>
 
+-   [`05de953`](https://github.com/stdlib-js/stdlib/commit/05de95303a8e12e7cc5c1c0d07905284e261d51f) - **fix:** widen `seed`/`state` types in `random/streams/randi` [(#17417)](https://github.com/stdlib-js/stdlib/pull/17417) _(by Philipp Burckhardt)_
 -   [`f320edb`](https://github.com/stdlib-js/stdlib/commit/f320edb7a60bccb991b25027fd8af70e9d25909a) - **fix:** widen `seed`/`state` types [(#12568)](https://github.com/stdlib-js/stdlib/pull/12568) _(by Philipp Burckhardt)_
 -   [`371dced`](https://github.com/stdlib-js/stdlib/commit/371dcede7b6ce04a7306829d7329f655fb27be27) - **fix:** widen instance `seed`/`state` types [(#12567)](https://github.com/stdlib-js/stdlib/pull/12567) _(by Philipp Burckhardt)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
