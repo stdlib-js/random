@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-12)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`371dced`](https://github.com/stdlib-js/stdlib/commit/371dcede7b6ce04a7306829d7329f655fb27be27) - widen instance `seed`/`state` types [(#12567)](https://github.com/stdlib-js/stdlib/pull/12567)
 -   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565)
 -   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569)
 -   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570)
@@ -29,6 +30,7 @@
 
 <details>
 
+-   [`371dced`](https://github.com/stdlib-js/stdlib/commit/371dcede7b6ce04a7306829d7329f655fb27be27) - **fix:** widen instance `seed`/`state` types [(#12567)](https://github.com/stdlib-js/stdlib/pull/12567) _(by Philipp Burckhardt)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - **fix:** add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565) _(by Philipp Burckhardt, Athan Reines)_
 -   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - **fix:** correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569) _(by Philipp Burckhardt, Athan Reines)_
